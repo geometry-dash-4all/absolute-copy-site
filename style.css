@@ -2,24 +2,47 @@
    STRICT: ZERO CSS gradients, riveted chamfer plates, Titanium Slate + Brushed Brass + Ivory Parchment. */
 
 :root {
-  --bg: #181A1F;
-  --surface: #21242B;
-  --recess: #111317;
-  --border: #383E4A;
-  --text: #F4F1EA;
-  --muted: #9EA5B3;
-  --brass: #D99B26;
-  --brass-dark: #78520D;
-  --brass-soft: #2E2514;
+  --bg: #F6F3EC;
+  --surface: #FFFFFF;
+  --recess: #EBE6DA;
+  --border: #D2C9B6;
+  --text: #181A1F;
+  --muted: #5C574D;
+  --brass: #A66E0A;
+  --brass-dark: #784E04;
+  --brass-soft: #F7EFE0;
   --copper: #B86B35;
   --ivory: #FAF7F0;
   --ivory-border: #D6CEBE;
   --ivory-ink: #181A1F;
   --ivory-muted: #5C574D;
-  --good: #22C55E;
-  --good-bg: #132A1D;
-  --danger: #EF4444;
-  --danger-bg: #311518;
+  --good: #15803D;
+  --good-bg: #DCFCE7;
+  --danger: #B91C1C;
+  --danger-bg: #FEE2E2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #181A1F;
+    --surface: #21242B;
+    --recess: #111317;
+    --border: #383E4A;
+    --text: #F4F1EA;
+    --muted: #9EA5B3;
+    --brass: #D99B26;
+    --brass-dark: #78520D;
+    --brass-soft: #2E2514;
+    --copper: #B86B35;
+    --ivory: #FAF7F0;
+    --ivory-border: #D6CEBE;
+    --ivory-ink: #181A1F;
+    --ivory-muted: #5C574D;
+    --good: #22C55E;
+    --good-bg: #132A1D;
+    --danger: #FCA5A5;
+    --danger-bg: #311518;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -152,7 +175,7 @@ h1 {
 
 .btn.primary {
   background: var(--brass);
-  color: #181A1F;
+  color: #FFFFFF;
 }
 
 .btn.secondary {
@@ -274,8 +297,8 @@ h1 {
 
 .bench-status.blocked {
   background: var(--danger-bg);
-  color: #FCA5A5;
-  border-color: #7F1D1D;
+  color: var(--danger);
+  border-color: rgba(185, 28, 28, 0.35);
 }
 
 /* Feature & Preview Grids */
